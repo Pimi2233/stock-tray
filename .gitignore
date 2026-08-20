@@ -1,0 +1,7 @@
+dist/
+build/
+__pycache__/
+*.spec
+*.exe
+*.pyc
+.stock_tray_config.json
